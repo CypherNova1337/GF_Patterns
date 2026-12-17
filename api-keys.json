@@ -17,7 +17,7 @@
         "EAACEdEose0cBA[a-zA-Z0-9]+",
         "SG\\.[a-zA-Z0-9_\\-]{22}\\.[a-zA-Z0-9_\\-]{43}",
         "sq0(atp|csp)-[0-9A-Za-z\\-_]{20,}",
-        "((?:A3T[A-Z0-9]|AKIA|AGPA|AROA|AIPA|ANPA|ANVA|ASIA)[A-Z0-9]{16})",
+        "((A3T[A-Z0-9]|AKIA|AGPA|AROA|AIPA|ANPA|ANVA|ASIA)[A-Z0-9]{16})",
         "bearer [a-zA-Z0-9_\\-\\.=]+",
         "BEGIN (RSA|EC|PGP|OPENSSH) PRIVATE KEY",
         "access_key",
