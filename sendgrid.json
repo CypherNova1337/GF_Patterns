@@ -1,0 +1,4 @@
+{
+    "flags": "-HanrEo",
+    "pattern": "SG\\.[a-zA-Z0-9_-]{22}\\.[a-zA-Z0-9_-]{43}"
+}
