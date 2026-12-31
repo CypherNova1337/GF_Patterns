@@ -15,7 +15,7 @@ Many older patterns would only confirm the *presence* of a potential vulnerabili
 
 **New Way:**
 - **Pattern:** `(?:[?&;])([a-zA-Z0-9_.-]+)=`
-- **Result:** Uses `grep -o` to extract only the parameter names.
+- Result: Uses `grep -o` to extract only the parameter names.
 - `id`
 - `user`
 - `page`
@@ -36,14 +36,14 @@ Modern secrets have specific, identifiable formats. Instead of just looking for 
 
 ### 3. Comprehensive Coverage for the Modern Stack
 
-The web isn't just PHP and jQuery anymore. We've added hundreds of new keywords and entire new pattern files to cover the modern technology landscape.
+The web isnt just PHP and jQuery anymore. We've added hundreds of new keywords and entire new pattern files to cover the modern technology landscape.
 
 - **Cloud Providers:** AWS, Google Cloud (GCP), Azure, DigitalOcean.
 - **SaaS & APIs:** Stripe, Twilio, Slack, Mailgun, SendGrid, GitLab, npm, Shopify, Postman, Discord, Telegram, etc.
-- **LLM / AI Providers:** Format-anchored keys for OpenAI, Groq, Replicate, Hugging Face and others (`llm-keys`), tuned for high confidence and low false positives.
+- LLM / AI Providers: Format-anchored keys for OpenAI, Groq, Replicate, Hugging Face and others (`llm-keys`), tuned for high confidence and low false positives.
 - **Modern Frameworks:** React, Vue, Next.js, FastAPI, Spring Boot.
 - **DevOps & Infrastructure:** Docker, Kubernetes, Terraform, Jenkins.
-- **New Frontiers:** A brand new `ai.json` pattern to find keywords related to AI/ML services, frameworks (PyTorch, TensorFlow), and vector databases (Pinecone, Weaviate).
+- New Frontiers: A brand new `ai.json` pattern to find keywords related to AI/ML services, frameworks (PyTorch, TensorFlow), and vector databases (Pinecone, Weaviate).
 
 ## How to Use
 
